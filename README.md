@@ -5,7 +5,7 @@ Building technology that makes everyday life easier.
 </h3>
 
 <p align="center">
-A founder-led team building a connected healthcare platform,
+A founder-led team building a connected healthcare platform,<br>
 starting in Bihar, India.
 </p>
 
@@ -23,7 +23,7 @@ We bring product development, full stack engineering, database design, and field
 
 ## 🏥 What We Are Building
 
-Our current project, **Project Health**, is a healthcare platform connecting patients, hospitals, and our internal operations team through three products.
+Our current project, **Project Health**, connects patients and hospitals through appointment booking, hospital management tools, and digital medical records.
 
 ### 📱 Patient App
 
@@ -46,17 +46,6 @@ Designed for authorised hospital reception staff and administrators to:
 - Manage visit-related bills and recorded receipts.
 - Access hospital operations information within their permitted scope.
 
-### 🧑‍💼 Internal Employee Dashboard
-
-Designed for our authorised team to:
-
-- Coordinate hospital onboarding.
-- Maintain hospital information and publication workflows.
-- Support patients and hospital partners.
-- Monitor platform operations according to assigned permissions.
-
-**All three products use one shared backend and an agreed data model.**
-
 ---
 
 ## 🎯 The Problem We Want to Solve
@@ -71,14 +60,14 @@ Our initial rollout is planned for **Bihar**, with expansion guided by what we l
 
 ## 👥 Our Team
 
-| Team Member | Role | Main Responsibilities |
-| --- | --- | --- |
-| **Ankit Kumar** | Founder & Full Stack Engineer | Product direction, patient app development, shared backend coordination, database design, and integration |
-| **Rohit** | Hospital Dashboard Developer | Hospital-facing web dashboard and operational workflows |
-| **Bajrang** | Internal Employee Dashboard Developer | Internal dashboard and authorised operations workflows |
-| **Om** | Hospital Research & Outreach | Hospital research, field data collection, and onboarding insights |
+| Team Member | Role | Main Responsibilities | GitHub |
+| --- | --- | --- | --- |
+| **Ankit Kumar** | Founder & Full Stack Engineer | Product direction, patient app development, shared backend coordination, database design, and integration | [@BuildTheFuture01](https://github.com/BuildTheFuture01) |
+| **Rohit Bhardwaj Singh** | Hospital Dashboard Developer | Hospital-facing web dashboard and operational workflows | [@rohitbhardwajsingh](https://github.com/rohitbhardwajsingh) |
+| **Bajrang** | Internal Dashboard Developer | Internal tools and authorised operations workflows | [@Bajrang007](https://github.com/Bajrang007) |
+| **Om Kumar** | Hospital Research & Outreach | Hospital research, field data collection, and onboarding insights | [@omkumar-01codes](https://github.com/omkumar-01codes) |
 
-We coordinate shared database changes and API contracts so each product works with consistent records and business rules.
+We coordinate shared database changes and API contracts so our products work with consistent records and business rules.
 
 ---
 
@@ -87,7 +76,7 @@ We coordinate shared database changes and API contracts so each product works wi
 | Area | Technologies |
 | --- | --- |
 | Patient App | React Native, Expo |
-| Web Dashboards | React.js |
+| Web Development | React.js |
 | Shared Backend | Node.js, Express.js, REST APIs |
 | Business Database | MySQL |
 | Planned File Storage | MongoDB / GridFS |
@@ -101,7 +90,7 @@ We coordinate shared database changes and API contracts so each product works wi
 
 The platform is **under active development**.
 
-- Established the shared backend structure for all three products.
+- Established the shared backend structure.
 - Created an initial **42-table MySQL schema** using versioned SQL files.
 - Verified **eight SQL relationship smoke checks** in the local development environment.
 - Set up Docker-based MySQL, MongoDB, Redis, and backend services.
@@ -129,8 +118,9 @@ Local database tests verify the tested SQL relationships. Production readiness, 
 
 ## 📬 Connect With Us
 
-- **GitHub:** [BuildTheFuture](https://github.com/BuildTheFuture01)
-- **Founder:** [Ankit Kumar](https://github.com/Ankitkumarthakur0)
+- **Organisation:** [Health-Project-Startup](https://github.com/Health-Project-Startup)
+- **BuildTheFuture:** [@BuildTheFuture01](https://github.com/BuildTheFuture01)
+- **Founder’s Personal GitHub:** [Ankit Kumar](https://github.com/Ankitkumarthakur0)
 - **Email:** [ankitkumarthakur2806@gmail.com](mailto:ankitkumarthakur2806@gmail.com)
 
 ---
