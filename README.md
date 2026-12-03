@@ -62,7 +62,7 @@ Our initial rollout is planned for **Bihar**, with expansion guided by what we l
 
 | Team Member | Role | Main Responsibilities | GitHub |
 | --- | --- | --- | --- |
-| **Ankit Kumar** | Founder & Full Stack Engineer | Product direction, patient app development, shared backend coordination, database design, and integration | [@BuildTheFuture01](https://github.com/BuildTheFuture01) |
+| **Ankit Kumar** | Founder & Full Stack Engineer | Product direction, patient app development, shared backend coordination, database design, and integration | [@Ankitkumarthakur0]((https://github.com/Ankitkumarthakur0)) |
 | **Rohit Bhardwaj Singh** | Hospital Dashboard Developer | Hospital-facing web dashboard and operational workflows | [@rohitbhardwajsingh](https://github.com/rohitbhardwajsingh) |
 | **Bajrang** | Internal Dashboard Developer | Internal tools and authorised operations workflows | [@Bajrang007](https://github.com/Bajrang007) |
 | **Om Kumar** | Hospital Research & Outreach | Hospital research, field data collection, and onboarding insights | [@omkumar-01codes](https://github.com/omkumar-01codes) |
